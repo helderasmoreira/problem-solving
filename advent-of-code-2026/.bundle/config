@@ -1,0 +1,2 @@
+---
+BUNDLE_BUILD__CBC___WRAPPER: "--with-cbc-lib=/opt/homebrew/opt/cbc/lib"
